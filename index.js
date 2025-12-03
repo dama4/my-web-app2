@@ -4,7 +4,7 @@ const server = http.createServer((req, res) => {
   if (req.url === '/') {
     res.statusCode = 200;
     res.setHeader('Content-Type', 'text/plain');
-    res.end('Hello, this is my Node.js web application!\n');
+    res.end('Hello, World! (Authentication Feature)');
   } else if (req.url === '/feature') {
     res.statusCode = 200;
     res.setHeader('Content-Type', 'text/plain');
